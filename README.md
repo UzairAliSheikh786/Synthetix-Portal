@@ -29,6 +29,6 @@ A future version could use a modern frontend, a backend API, a relational databa
 
 **Uzair Ali** · [GitHub](https://github.com/UzairAliSheikh786)
 
-## Search keywords
+## Search Keywords
 
-learning-management-system, lms, education-technology, student-portal, course-management, e-learning, project-concept
+learning-management-system, lms, education-technology, edtech, student-portal, instructor-portal, course-management, course-enrollment, e-learning, online-learning, digital-classroom, learning-platform, lesson-management, learning-materials, assignment-management, student-progress, role-based-access-control, student-dashboard, teacher-dashboard, education-software, academic-portal, web-application, software-engineering, project-concept, product-prototype
