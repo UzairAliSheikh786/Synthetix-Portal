@@ -4,7 +4,7 @@ Synthetix Portal is a proposed Learning Management System (LMS) concept intended
 
 ## Current status
 
-<badge>Concept / placeholder</badge>
+**Status: Concept / placeholder**
 
 This repository currently contains the project description only. It does **not** yet include an implemented web application, backend, database, authentication, or deployment.
 
